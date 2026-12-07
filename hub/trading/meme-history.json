@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-11-30T16:56:11.551661+00:00",
+  "updatedAt": "2026-12-07T17:00:13.300530+00:00",
   "source": "Binance public spot daily candles (USDT)",
   "currency": "USDT",
   "assets": {
     "SHIB": {
       "availableFrom": "2021-05-10",
-      "points": 2030,
+      "points": 2037,
       "fiveYears": {
         "status": "ok",
-        "start": "2021-11-29",
-        "end": "2026-11-29",
+        "start": "2021-12-06",
+        "end": "2026-12-06",
         "points": 1827,
-        "startPriceUSDT": 4.522e-05,
-        "endPriceUSDT": 3.6e-06,
-        "buyHoldPercent": -92.04,
-        "maxDrawdownPercent": -92.54,
-        "annualizedVolatilityPercent": 91.17,
+        "startPriceUSDT": 3.677e-05,
+        "endPriceUSDT": 3.23e-06,
+        "buyHoldPercent": -91.22,
+        "maxDrawdownPercent": -92.45,
+        "annualizedVolatilityPercent": 91.31,
         "coverageYears": 5.0
       },
       "tenYears": {
         "status": "partiel",
         "start": "2021-05-10",
-        "end": "2026-11-29",
-        "points": 2030,
+        "end": "2026-12-06",
+        "points": 2037,
         "startPriceUSDT": 3.466e-05,
-        "endPriceUSDT": 3.6e-06,
-        "buyHoldPercent": -89.61,
-        "maxDrawdownPercent": -95.52,
-        "annualizedVolatilityPercent": 112.98,
-        "coverageYears": 5.56
+        "endPriceUSDT": 3.23e-06,
+        "buyHoldPercent": -90.68,
+        "maxDrawdownPercent": -96.27,
+        "annualizedVolatilityPercent": 113.05,
+        "coverageYears": 5.57
       },
       "backtests": {
         "fiveYears": {
           "status": "ok",
-          "start": "2021-11-29",
-          "end": "2026-11-29",
+          "start": "2021-12-06",
+          "end": "2026-12-06",
           "methods": {
             "buy_hold": {
-              "returnPercent": -92.05,
-              "maxDrawdownPercent": -92.54,
+              "returnPercent": -91.23,
+              "maxDrawdownPercent": -92.45,
               "orders": 1
             },
             "sma20_100": {
-              "returnPercent": -12.15,
+              "returnPercent": 8.04,
               "maxDrawdownPercent": -69.39,
               "orders": 28
             },
@@ -325,45 +325,49 @@
         {
           "date": "2026-11-01",
           "priceUSD": 4.71e-06
+        },
+        {
+          "date": "2026-12-01",
+          "priceUSD": 3.63e-06
         }
       ]
     },
     "DOGE": {
       "availableFrom": "2019-07-05",
-      "points": 2705,
+      "points": 2712,
       "fiveYears": {
         "status": "ok",
-        "start": "2021-11-29",
-        "end": "2026-11-29",
+        "start": "2021-12-06",
+        "end": "2026-12-06",
         "points": 1827,
-        "startPriceUSDT": 0.215,
-        "endPriceUSDT": 0.0575,
-        "buyHoldPercent": -73.26,
-        "maxDrawdownPercent": -88.34,
-        "annualizedVolatilityPercent": 88.93,
+        "startPriceUSDT": 0.1776,
+        "endPriceUSDT": 0.04905,
+        "buyHoldPercent": -72.38,
+        "maxDrawdownPercent": -90.44,
+        "annualizedVolatilityPercent": 89.21,
         "coverageYears": 5.0
       },
       "tenYears": {
         "status": "partiel",
         "start": "2019-07-05",
-        "end": "2026-11-29",
-        "points": 2705,
+        "end": "2026-12-06",
+        "points": 2712,
         "startPriceUSDT": 0.0038701,
-        "endPriceUSDT": 0.0575,
-        "buyHoldPercent": 1385.75,
-        "maxDrawdownPercent": -92.33,
-        "annualizedVolatilityPercent": 185.55,
-        "coverageYears": 7.4
+        "endPriceUSDT": 0.04905,
+        "buyHoldPercent": 1167.41,
+        "maxDrawdownPercent": -93.54,
+        "annualizedVolatilityPercent": 185.47,
+        "coverageYears": 7.42
       },
       "backtests": {
         "fiveYears": {
           "status": "ok",
-          "start": "2021-11-29",
-          "end": "2026-11-29",
+          "start": "2021-12-06",
+          "end": "2026-12-06",
           "methods": {
             "buy_hold": {
-              "returnPercent": -73.31,
-              "maxDrawdownPercent": -88.34,
+              "returnPercent": -72.44,
+              "maxDrawdownPercent": -90.44,
               "orders": 1
             },
             "sma20_100": {
@@ -738,49 +742,53 @@
         {
           "date": "2026-11-01",
           "priceUSD": 0.07552
+        },
+        {
+          "date": "2026-12-01",
+          "priceUSD": 0.05873
         }
       ]
     },
     "BTC": {
       "availableFrom": "2017-08-17",
-      "points": 3392,
+      "points": 3399,
       "fiveYears": {
         "status": "ok",
-        "start": "2021-11-29",
-        "end": "2026-11-29",
+        "start": "2021-12-06",
+        "end": "2026-12-06",
         "points": 1827,
-        "startPriceUSDT": 57776.25,
-        "endPriceUSDT": 60013.02,
-        "buyHoldPercent": 3.87,
-        "maxDrawdownPercent": -72.69,
-        "annualizedVolatilityPercent": 50.51,
+        "startPriceUSDT": 50441.92,
+        "endPriceUSDT": 46428.74,
+        "buyHoldPercent": -7.96,
+        "maxDrawdownPercent": -68.96,
+        "annualizedVolatilityPercent": 51.08,
         "coverageYears": 5.0
       },
       "tenYears": {
         "status": "partiel",
         "start": "2017-08-17",
-        "end": "2026-11-29",
-        "points": 3392,
+        "end": "2026-12-06",
+        "points": 3399,
         "startPriceUSDT": 4285.08,
-        "endPriceUSDT": 60013.02,
-        "buyHoldPercent": 1300.51,
+        "endPriceUSDT": 46428.74,
+        "buyHoldPercent": 983.5,
         "maxDrawdownPercent": -83.19,
-        "annualizedVolatilityPercent": 66.44,
-        "coverageYears": 9.28
+        "annualizedVolatilityPercent": 66.7,
+        "coverageYears": 9.3
       },
       "backtests": {
         "fiveYears": {
           "status": "ok",
-          "start": "2021-11-29",
-          "end": "2026-11-29",
+          "start": "2021-12-06",
+          "end": "2026-12-06",
           "methods": {
             "buy_hold": {
-              "returnPercent": 3.66,
-              "maxDrawdownPercent": -72.74,
+              "returnPercent": -8.14,
+              "maxDrawdownPercent": -68.96,
               "orders": 1
             },
             "sma20_100": {
-              "returnPercent": 65.07,
+              "returnPercent": 89.07,
               "maxDrawdownPercent": -39.83,
               "orders": 24
             },
@@ -1243,6 +1251,10 @@
         {
           "date": "2026-11-01",
           "priceUSD": 78354.0
+        },
+        {
+          "date": "2026-12-01",
+          "priceUSD": 59696.32
         }
       ]
     }
