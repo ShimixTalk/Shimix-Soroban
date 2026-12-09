@@ -18,14 +18,18 @@ def approved_history_priority_change(previous,current):
  # Explicit history-budget correction, 2026-11-16; exact engine pair only.
  return hashlib.sha256(previous).hexdigest()=='12f2d97e8b6a390544f447ea27b799335b73beb6861544615980816ebd6912ca' and hashlib.sha256(current).hexdigest()=='983b27d7f29c079d554ecc61324c063e348fc9eeb82c8caf742e2609762bacae'
 
+def approved_market_analysis_change(previous,current):
+ # Owner approval 2026-12-09: stablecoin shortlist filter, volatility filter, Bitcoin regime, readable score; risk limits unchanged.
+ return hashlib.sha256(previous).hexdigest()=='983b27d7f29c079d554ecc61324c063e348fc9eeb82c8caf742e2609762bacae' and hashlib.sha256(current).hexdigest()=='e367cca03cab42637345a13fd256967b28e7067e8d90814efb0893aa9bc83c9a'
+
 def verify(root,base):
  root=Path(root).resolve()
- if hashlib.sha256((root/'hub/trading/entry_review.py').read_bytes()).hexdigest()!='82b6f4d0c6256f420108a4d5aab5c28f240be03439f9586a162b9e5587c35834':raise ValueError('Module d’analyse non conforme à la révision testée')
+ if hashlib.sha256((root/'hub/trading/entry_review.py').read_bytes()).hexdigest()!='4188eb095e1275e0642422e452c17715d19f63a94a9f50908f896357d7cc3064':raise ValueError('Module d’analyse non conforme à la révision testée')
  if not re.fullmatch(r'[0-9a-f]{40}',base):raise ValueError('Référence de base exacte requise')
  checks={}
  for name in PROTECTED:
   previous=subprocess.check_output(['git','-C',str(root),'show',base+':'+name]);current=(root/name).read_bytes()
-  if current!=previous and not (name=='hub/trading/autonomous_simulation.py' and (approved_protection_change(previous,current) or approved_owner_policy_change(previous,current) or approved_history_priority_change(previous,current))):raise ValueError('Fichier existant différent de la base : '+name)
+  if current!=previous and not (name=='hub/trading/autonomous_simulation.py' and (approved_protection_change(previous,current) or approved_owner_policy_change(previous,current) or approved_history_priority_change(previous,current) or approved_market_analysis_change(previous,current))):raise ValueError('Fichier existant différent de la base : '+name)
   checks[name]=hashlib.sha256(current).hexdigest()
  policy=json.loads((root/'learning/policy.json').read_text());policy_check(policy)
  if policy['openai']!=dict(enabled=False,monthlyBudgetUsd=0,maxRequestUsd=0):raise ValueError('OpenAI doit rester désactivé, budget nul')

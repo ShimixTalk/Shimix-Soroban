@@ -30,8 +30,8 @@ class EntryReviewTests(unittest.TestCase):
   # Seed fresh history independently of the prioritized download budget.
   s['dailyHistory']={'usd1-wlfi':list(range(70,101))};s['historyUpdated']={'usd1-wlfi':NOW.timestamp()}
   r=fixtures.RobotRegressionTests().run_robot(s,rows);self.assertNotIn('USD1',r['holdings'])
-  self.assertEqual(r['signals']['USD1']['originalAction'],'Achat')
-  self.assertIn('Stablecoin',r['signals']['USD1']['reason'])
+  # Stablecoins are now filtered before analysis: no history download, no buy signal.
+  self.assertNotIn('USD1',r['signals'])
   s.update(cash=1500,holdings={'USD1':1},entryPrices={'USD1':120})
   r=fixtures.RobotRegressionTests().run_robot(s,rows,buy=False);self.assertNotIn('USD1',r['holdings'])
   self.assertLess(r['trades'][0]['exitReview']['netPnl'],0)

@@ -2,9 +2,9 @@
 """SHIMIX Trading: simulation only. No broker API or real orders."""
 import base64, datetime, json, os, time, urllib.error, urllib.parse, urllib.request, math
 try:
-    from entry_review import review as review_entry, VERSION as ENTRY_REVIEW_VERSION, exit_review
+    from entry_review import review as review_entry, VERSION as ENTRY_REVIEW_VERSION, exit_review, analyse, market_down, STABLE_IDS
 except ModuleNotFoundError:
-    from hub.trading.entry_review import review as review_entry, VERSION as ENTRY_REVIEW_VERSION, exit_review
+    from hub.trading.entry_review import review as review_entry, VERSION as ENTRY_REVIEW_VERSION, exit_review, analyse, market_down, STABLE_IDS
 API="https://api.coingecko.com/api/v3"
 REPO=os.environ.get("GITHUB_REPOSITORY","ShimixTalk/Shimix-Soroban")
 BRANCH=os.environ.get("SHIMIX_BRANCH","shimix-hub")
@@ -304,7 +304,8 @@ def main():
         save_protection_state(state,{},stamp,file["sha"],[str(exc)])
         print("Marché indisponible, aucune opération");return
     state["marketDataAvailable"]=True
-    eligible=[x for x in market if valid_market_row(x) and x["total_volume"]>=2000000 and x["market_cap"]>=50000000]
+    # Stablecoins can never be bought: keep them out so history downloads go to real candidates.
+    eligible=[x for x in market if valid_market_row(x) and x["total_volume"]>=2000000 and x["market_cap"]>=50000000 and x["id"] not in STABLE_IDS]
     ranked=sorted(eligible,key=lambda x:(__import__("math").log10(max(1,float(x.get("total_volume") or 1)))*2+min(12,abs(float(x.get("price_change_percentage_24h") or 0)))*0.6),reverse=True)
     selected=ranked[:20];prices={}
     # Never reuse stale quotes from previous runs for valuation or orders.
@@ -350,6 +351,9 @@ def main():
         time.sleep(2)
     state["dailyHistory"]=hist
     signals={};candidates=[]
+    btc_fresh=0<=now.timestamp()-float(state.get("historyUpdated",{}).get("bitcoin",0))<86400
+    market_is_down=btc_fresh and market_down(hist.get("bitcoin"))
+    state["marketRegime"]={"bitcoinDown":market_is_down,"bitcoinHistoryFresh":btc_fresh,"checkedAt":stamp}
     for x in selected:
         p=hist.get(x["id"],[]);sym=x["symbol"].upper()
         age=now.timestamp()-float(state.get("historyUpdated",{}).get(x["id"],0))
@@ -357,9 +361,9 @@ def main():
             signals[sym]={"action":"Attente","reason":"Historique insuffisant"};continue
         rs=rsi(p);a=sma(p,7);b=sma(p,21);prev=sma(p[:-1],21)
         action=("Achat" if (rs<35 and a>b and p[-1]>prev) or (state.get("experimentMode")=="aggressive_simulation" and rs<45 and p[-1]>p[-2] and a>=b*0.97) else "Vente" if rs>65 and a<b else "Attente")
-        signals[sym]={"action":action,"rsi":round(rs,2),"sma7":a,"sma21":b,"reason":"RSI et moyennes mobiles"}
+        signals[sym]={"action":action,"rsi":round(rs,2),"sma7":a,"sma21":b,"reason":"RSI et moyennes mobiles","analysis":analyse(p,rs,a,b,market_is_down=market_is_down)}
         if action=="Achat":
-            analysis=review_entry(x["id"],p,prices[sym],a,b,state.get("feeRate",.001),state.get("spreadRate",.001),state.get("slippageRate",.001),quote_at=x.get("last_updated"),now=now)
+            analysis=review_entry(x["id"],p,prices[sym],a,b,state.get("feeRate",.001),state.get("spreadRate",.001),state.get("slippageRate",.001),quote_at=x.get("last_updated"),now=now,market_is_down=market_is_down)
             signals[sym]["entryReview"]=analysis;signals[sym]["originalAction"]="Achat"
             signals[sym]["reason"]=" ; ".join(analysis["reasons"])
             if analysis["allowed"] and entry_asset_allowed(x):candidates.append((45-rs,sym))
