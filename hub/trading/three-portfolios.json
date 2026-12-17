@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T13:10:53.049Z",
+  "updatedAt": "2026-12-17T19:02:59.689Z",
   "simulationOnly": true,
   "realOrdersEnabled": false,
   "totalInitial": 1600,
-  "totalValue": 1123.19,
-  "totalProfit": -276.81,
+  "totalValue": 1137.49,
+  "totalProfit": -262.51,
   "taxStatus": "Non calculée : fiscalité personnelle et courtier non vérifiés",
   "costStatus": "Hypothèses de simulation, pas tarifs Crypto.com réels",
   "dataStatus": "Cotations CoinGecko indicatives; ETF et actions non tradés",
@@ -112,13 +112,13 @@
       "signals": {
         "BTC": {
           "action": "Attente",
-          "change24h": 3.43,
+          "change24h": 5.92,
           "reason": "Pas de signal suffisamment robuste",
           "estimatedCosts": 0.12
         },
         "ETH": {
           "action": "Attente",
-          "change24h": 4.67,
+          "change24h": 10.19,
           "reason": "Pas de signal suffisamment robuste",
           "estimatedCosts": 0.12
         }
@@ -875,21 +875,25 @@
         {
           "at": "2026-12-17T13:10:53.049Z",
           "value": 514.96
+        },
+        {
+          "at": "2026-12-17T19:02:59.689Z",
+          "value": 517.87
         }
       ],
       "peak": 560,
       "paused": true,
-      "value": 514.96,
-      "netProfit": -45.04,
+      "value": 517.87,
+      "netProfit": -42.13,
       "feesPaid": 0.3441186577724771,
-      "updatedAt": "2026-12-17T13:10:53.049Z",
+      "updatedAt": "2026-12-17T19:02:59.689Z",
       "lastPrices": {
-        "BTC": 42487,
-        "ETH": 1344.15,
-        "SOL": 53.18,
-        "DOGE": 0.04301061,
-        "LINK": 6.97,
-        "AVAX": 5.55
+        "BTC": 43061,
+        "ETH": 1386.24,
+        "SOL": 54,
+        "DOGE": 0.04426799,
+        "LINK": 7.08,
+        "AVAX": 5.64
       },
       "lastTradeAt": {
         "BTC": "2026-11-21T17:35:15.841Z",
@@ -1085,25 +1089,25 @@
       "signals": {
         "BTC": {
           "action": "Attente",
-          "change24h": 3.43,
+          "change24h": 5.92,
           "reason": "Pas de signal suffisamment robuste",
           "estimatedCosts": 0.19
         },
         "ETH": {
           "action": "Attente",
-          "change24h": 4.67,
+          "change24h": 10.19,
           "reason": "Pas de signal suffisamment robuste",
           "estimatedCosts": 0.19
         },
         "SOL": {
           "action": "Attente",
-          "change24h": 3.17,
+          "change24h": 6.71,
           "reason": "Pas de signal suffisamment robuste",
           "estimatedCosts": 0.19
         },
         "LINK": {
           "action": "Attente",
-          "change24h": 7.54,
+          "change24h": 10.14,
           "reason": "Pas de signal suffisamment robuste",
           "estimatedCosts": 0.19
         }
@@ -1860,21 +1864,25 @@
         {
           "at": "2026-12-17T13:10:53.049Z",
           "value": 356.82
+        },
+        {
+          "at": "2026-12-17T19:02:59.689Z",
+          "value": 363.29
         }
       ],
       "peak": 480,
       "paused": true,
-      "value": 356.82,
-      "netProfit": -123.18,
+      "value": 363.29,
+      "netProfit": -116.71,
       "feesPaid": 0.96,
-      "updatedAt": "2026-12-17T13:10:53.049Z",
+      "updatedAt": "2026-12-17T19:02:59.689Z",
       "lastPrices": {
-        "BTC": 42487,
-        "ETH": 1344.15,
-        "SOL": 53.18,
-        "DOGE": 0.04301061,
-        "LINK": 6.97,
-        "AVAX": 5.55
+        "BTC": 43061,
+        "ETH": 1386.24,
+        "SOL": 54,
+        "DOGE": 0.04426799,
+        "LINK": 7.08,
+        "AVAX": 5.64
       },
       "lastTradeAt": {
         "LINK": "2026-11-16T01:38:34.253Z",
@@ -2040,39 +2048,39 @@
       "signals": {
         "BTC": {
           "action": "Attente",
-          "change24h": 3.43,
+          "change24h": 5.92,
           "reason": "Pas de signal suffisamment robuste",
           "estimatedCosts": 0.21
         },
         "ETH": {
           "action": "Attente",
-          "change24h": 4.67,
+          "change24h": 10.19,
           "reason": "Pas de signal suffisamment robuste",
-          "estimatedCosts": 0.23
+          "estimatedCosts": 0.24
         },
         "SOL": {
           "action": "Attente",
-          "change24h": 3.17,
+          "change24h": 6.71,
           "reason": "Pas de signal suffisamment robuste",
-          "estimatedCosts": 0.22
+          "estimatedCosts": 0.23
         },
         "LINK": {
           "action": "Attente",
-          "change24h": 7.54,
+          "change24h": 10.14,
           "reason": "Pas de signal suffisamment robuste",
-          "estimatedCosts": 0.28
+          "estimatedCosts": 0.29
         },
         "AVAX": {
           "action": "Attente",
-          "change24h": 6.31,
+          "change24h": 8.19,
           "reason": "Pas de signal suffisamment robuste",
           "estimatedCosts": 0.33
         },
         "DOGE": {
           "action": "Attente",
-          "change24h": 5.68,
+          "change24h": 8.37,
           "reason": "Pas de signal suffisamment robuste",
-          "estimatedCosts": 0.22
+          "estimatedCosts": 0.23
         }
       },
       "history": [
@@ -2827,21 +2835,25 @@
         {
           "at": "2026-12-17T13:10:53.049Z",
           "value": 251.41
+        },
+        {
+          "at": "2026-12-17T19:02:59.689Z",
+          "value": 256.33
         }
       ],
       "peak": 360.00156364422924,
       "paused": true,
-      "value": 251.41,
-      "netProfit": -108.59,
+      "value": 256.33,
+      "netProfit": -103.67,
       "feesPaid": 0.72,
-      "updatedAt": "2026-12-17T13:10:53.049Z",
+      "updatedAt": "2026-12-17T19:02:59.689Z",
       "lastPrices": {
-        "BTC": 42487,
-        "ETH": 1344.15,
-        "SOL": 53.18,
-        "DOGE": 0.04301061,
-        "LINK": 6.97,
-        "AVAX": 5.55
+        "BTC": 43061,
+        "ETH": 1386.24,
+        "SOL": 54,
+        "DOGE": 0.04426799,
+        "LINK": 7.08,
+        "AVAX": 5.64
       },
       "lastTradeAt": {
         "AVAX": "2026-11-11T09:08:49.875Z",
