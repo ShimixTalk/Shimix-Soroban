@@ -1,15 +1,15 @@
 {
-  "cursor": "f09ae8f7158b5f4d2211caebdad969bfeac19cbd",
+  "cursor": "ec6f3117e0d808f73e50247f9c8a986fe115e367",
   "historyAttempts": {
     "avalanche-2": "2026-12-19T22:35:39.952034+00:00",
-    "bitcoin": "2026-12-19T15:52:19.214630+00:00",
+    "bitcoin": "2026-12-20T01:28:57.045562+00:00",
     "chainlink": "2026-12-19T19:43:57.720092+00:00",
     "dogecoin": "2026-12-19T22:35:39.952034+00:00",
-    "ethereum": "2026-12-19T15:52:19.214630+00:00",
+    "ethereum": "2026-12-20T01:28:57.045562+00:00",
     "solana": "2026-12-19T19:43:57.720092+00:00"
   },
-  "lastCollectedAt": "2026-12-19T22:35:39.952034+00:00",
-  "portfolioCursor": "59ce6e8c2b10a048a7e5fb041f7ad7fdc2f06206",
+  "lastCollectedAt": "2026-12-20T01:28:57.045562+00:00",
+  "portfolioCursor": "88203a0cc429a2df10fe00a16037bed08077627e",
   "segments": [
     "events/2026-11-11-0001.jsonl",
     "events/2026-11-12-0001.jsonl",
@@ -49,7 +49,8 @@
     "events/2026-12-16-0001.jsonl",
     "events/2026-12-17-0001.jsonl",
     "events/2026-12-18-0001.jsonl",
-    "events/2026-12-19-0001.jsonl"
+    "events/2026-12-19-0001.jsonl",
+    "events/2026-12-20-0001.jsonl"
   ],
   "version": 1
 }
