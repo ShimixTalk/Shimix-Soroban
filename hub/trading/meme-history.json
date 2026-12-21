@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-14T22:40:36.439499+00:00",
+  "updatedAt": "2026-12-21T12:58:58.754984+00:00",
   "source": "Binance public spot daily candles (USDT)",
   "currency": "USDT",
   "assets": {
     "SHIB": {
       "availableFrom": "2021-05-10",
-      "points": 2044,
+      "points": 2051,
       "fiveYears": {
         "status": "ok",
-        "start": "2021-12-13",
-        "end": "2026-12-13",
+        "start": "2021-12-20",
+        "end": "2026-12-20",
         "points": 1827,
-        "startPriceUSDT": 3.29e-05,
-        "endPriceUSDT": 3.26e-06,
-        "buyHoldPercent": -90.09,
+        "startPriceUSDT": 3.122e-05,
+        "endPriceUSDT": 3.2e-06,
+        "buyHoldPercent": -89.75,
         "maxDrawdownPercent": -92.45,
-        "annualizedVolatilityPercent": 91.1,
+        "annualizedVolatilityPercent": 91.09,
         "coverageYears": 5.0
       },
       "tenYears": {
         "status": "partiel",
         "start": "2021-05-10",
-        "end": "2026-12-13",
-        "points": 2044,
+        "end": "2026-12-20",
+        "points": 2051,
         "startPriceUSDT": 3.466e-05,
-        "endPriceUSDT": 3.26e-06,
-        "buyHoldPercent": -90.59,
+        "endPriceUSDT": 3.2e-06,
+        "buyHoldPercent": -90.77,
         "maxDrawdownPercent": -96.27,
-        "annualizedVolatilityPercent": 112.87,
-        "coverageYears": 5.59
+        "annualizedVolatilityPercent": 112.7,
+        "coverageYears": 5.61
       },
       "backtests": {
         "fiveYears": {
           "status": "ok",
-          "start": "2021-12-13",
-          "end": "2026-12-13",
+          "start": "2021-12-20",
+          "end": "2026-12-20",
           "methods": {
             "buy_hold": {
-              "returnPercent": -90.11,
+              "returnPercent": -89.77,
               "maxDrawdownPercent": -92.45,
               "orders": 1
             },
             "sma20_100": {
-              "returnPercent": 20.75,
+              "returnPercent": 27.25,
               "maxDrawdownPercent": -69.39,
               "orders": 28
             },
@@ -334,40 +334,40 @@
     },
     "DOGE": {
       "availableFrom": "2019-07-05",
-      "points": 2719,
+      "points": 2726,
       "fiveYears": {
         "status": "ok",
-        "start": "2021-12-13",
-        "end": "2026-12-13",
+        "start": "2021-12-20",
+        "end": "2026-12-20",
         "points": 1827,
-        "startPriceUSDT": 0.1573,
-        "endPriceUSDT": 0.04789,
-        "buyHoldPercent": -69.55,
-        "maxDrawdownPercent": -90.44,
-        "annualizedVolatilityPercent": 89.13,
+        "startPriceUSDT": 0.1671,
+        "endPriceUSDT": 0.04884,
+        "buyHoldPercent": -70.77,
+        "maxDrawdownPercent": -90.55,
+        "annualizedVolatilityPercent": 88.65,
         "coverageYears": 5.0
       },
       "tenYears": {
         "status": "partiel",
         "start": "2019-07-05",
-        "end": "2026-12-13",
-        "points": 2719,
+        "end": "2026-12-20",
+        "points": 2726,
         "startPriceUSDT": 0.0038701,
-        "endPriceUSDT": 0.04789,
-        "buyHoldPercent": 1137.44,
-        "maxDrawdownPercent": -93.54,
-        "annualizedVolatilityPercent": 185.24,
-        "coverageYears": 7.44
+        "endPriceUSDT": 0.04884,
+        "buyHoldPercent": 1161.98,
+        "maxDrawdownPercent": -93.61,
+        "annualizedVolatilityPercent": 185.04,
+        "coverageYears": 7.46
       },
       "backtests": {
         "fiveYears": {
           "status": "ok",
-          "start": "2021-12-13",
-          "end": "2026-12-13",
+          "start": "2021-12-20",
+          "end": "2026-12-20",
           "methods": {
             "buy_hold": {
-              "returnPercent": -69.62,
-              "maxDrawdownPercent": -90.44,
+              "returnPercent": -70.83,
+              "maxDrawdownPercent": -90.55,
               "orders": 1
             },
             "sma20_100": {
@@ -751,39 +751,39 @@
     },
     "BTC": {
       "availableFrom": "2017-08-17",
-      "points": 3406,
+      "points": 3413,
       "fiveYears": {
         "status": "ok",
-        "start": "2021-12-13",
-        "end": "2026-12-13",
+        "start": "2021-12-20",
+        "end": "2026-12-20",
         "points": 1827,
-        "startPriceUSDT": 46702.75,
-        "endPriceUSDT": 47601.21,
-        "buyHoldPercent": 1.92,
+        "startPriceUSDT": 46914.16,
+        "endPriceUSDT": 46442.97,
+        "buyHoldPercent": -1.0,
         "maxDrawdownPercent": -68.96,
-        "annualizedVolatilityPercent": 51.07,
+        "annualizedVolatilityPercent": 51.09,
         "coverageYears": 5.0
       },
       "tenYears": {
         "status": "partiel",
         "start": "2017-08-17",
-        "end": "2026-12-13",
-        "points": 3406,
+        "end": "2026-12-20",
+        "points": 3413,
         "startPriceUSDT": 4285.08,
-        "endPriceUSDT": 47601.21,
-        "buyHoldPercent": 1010.86,
+        "endPriceUSDT": 46442.97,
+        "buyHoldPercent": 983.83,
         "maxDrawdownPercent": -83.19,
-        "annualizedVolatilityPercent": 66.71,
-        "coverageYears": 9.32
+        "annualizedVolatilityPercent": 66.67,
+        "coverageYears": 9.34
       },
       "backtests": {
         "fiveYears": {
           "status": "ok",
-          "start": "2021-12-13",
-          "end": "2026-12-13",
+          "start": "2021-12-20",
+          "end": "2026-12-20",
           "methods": {
             "buy_hold": {
-              "returnPercent": 1.72,
+              "returnPercent": -1.2,
               "maxDrawdownPercent": -68.96,
               "orders": 1
             },
