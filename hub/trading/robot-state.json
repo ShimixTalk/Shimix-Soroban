@@ -115,232 +115,7 @@
     "XDC": 0.0230088,
     "ZRO": 0.645503
   },
-  "signals": {
-    "ONDO": {
-      "action": "Attente",
-      "reason": "Historique insuffisant"
-    },
-    "BTW": {
-      "action": "Attente",
-      "reason": "Historique insuffisant"
-    },
-    "ENA": {
-      "action": "Attente",
-      "reason": "Historique insuffisant"
-    },
-    "BTC": {
-      "action": "Attente",
-      "rsi": 52.78,
-      "sma7": 42534.23596990273,
-      "sma21": 45939.5902481784,
-      "reason": "RSI et moyennes mobiles",
-      "analysis": {
-        "score": 20,
-        "verdict": "Défavorable",
-        "points": [
-          "Tendance de fond baissière (moyenne 7 j sous 21 j)",
-          "Cours sous sa moyenne 21 j",
-          "RSI 53 : zone normale",
-          "Calme : 2.8 % de variation moyenne par jour",
-          "Marché global baissier (Bitcoin sous sa moyenne 21 j)"
-        ],
-        "volatilityPercent": 2.84,
-        "change30dPercent": -20.1,
-        "marketDown": true,
-        "prediction": false
-      }
-    },
-    "VVV": {
-      "action": "Attente",
-      "reason": "Historique insuffisant"
-    },
-    "WLD": {
-      "action": "Attente",
-      "reason": "Historique insuffisant"
-    },
-    "ETH": {
-      "action": "Attente",
-      "rsi": 60.33,
-      "sma7": 1330.7308248658132,
-      "sma21": 1379.7483152785555,
-      "reason": "RSI et moyennes mobiles",
-      "analysis": {
-        "score": 40,
-        "verdict": "Défavorable",
-        "points": [
-          "Tendance de fond baissière (moyenne 7 j sous 21 j)",
-          "Cours au-dessus de sa moyenne 21 j",
-          "RSI 60 : zone normale",
-          "Calme : 3.0 % de variation moyenne par jour",
-          "Marché global baissier (Bitcoin sous sa moyenne 21 j)"
-        ],
-        "volatilityPercent": 3.05,
-        "change30dPercent": -3.84,
-        "marketDown": true,
-        "prediction": false
-      }
-    },
-    "NEAR": {
-      "action": "Attente",
-      "rsi": 10.67,
-      "sma7": 2.2143290201446377,
-      "sma21": 2.5707570871284595,
-      "reason": "RSI et moyennes mobiles",
-      "analysis": {
-        "score": 15,
-        "verdict": "Défavorable",
-        "points": [
-          "Tendance de fond baissière (moyenne 7 j sous 21 j)",
-          "Cours sous sa moyenne 21 j",
-          "RSI 11 : survente, mais la chute continue",
-          "Calme : 3.9 % de variation moyenne par jour",
-          "Marché global baissier (Bitcoin sous sa moyenne 21 j)"
-        ],
-        "volatilityPercent": 3.89,
-        "change30dPercent": -28.84,
-        "marketDown": true,
-        "prediction": false
-      }
-    },
-    "SOL": {
-      "action": "Attente",
-      "rsi": 52.25,
-      "sma7": 52.310278534065624,
-      "sma21": 56.81615308118095,
-      "reason": "RSI et moyennes mobiles",
-      "analysis": {
-        "score": 20,
-        "verdict": "Défavorable",
-        "points": [
-          "Tendance de fond baissière (moyenne 7 j sous 21 j)",
-          "Cours sous sa moyenne 21 j",
-          "RSI 52 : zone normale",
-          "Calme : 2.7 % de variation moyenne par jour",
-          "Marché global baissier (Bitcoin sous sa moyenne 21 j)"
-        ],
-        "volatilityPercent": 2.71,
-        "change30dPercent": -13.75,
-        "marketDown": true,
-        "prediction": false
-      }
-    },
-    "PIEVERSE": {
-      "action": "Attente",
-      "reason": "Historique insuffisant"
-    },
-    "ZEC": {
-      "action": "Attente",
-      "rsi": 26.17,
-      "sma7": 621.3869676740735,
-      "sma21": 697.8587101720971,
-      "reason": "RSI et moyennes mobiles",
-      "analysis": {
-        "score": 10,
-        "verdict": "Défavorable",
-        "points": [
-          "Tendance de fond baissière (moyenne 7 j sous 21 j)",
-          "Cours sous sa moyenne 21 j",
-          "RSI 26 : survente, mais la chute continue",
-          "Agité : 4.5 % de variation moyenne par jour",
-          "Marché global baissier (Bitcoin sous sa moyenne 21 j)"
-        ],
-        "volatilityPercent": 4.49,
-        "change30dPercent": -8.58,
-        "marketDown": true,
-        "prediction": false
-      }
-    },
-    "SUI": {
-      "action": "Attente",
-      "rsi": 61.77,
-      "sma7": 0.5208314725864669,
-      "sma21": 0.5504519842183078,
-      "reason": "RSI et moyennes mobiles",
-      "analysis": {
-        "score": 40,
-        "verdict": "Défavorable",
-        "points": [
-          "Tendance de fond baissière (moyenne 7 j sous 21 j)",
-          "Cours au-dessus de sa moyenne 21 j",
-          "RSI 62 : zone normale",
-          "Calme : 2.4 % de variation moyenne par jour",
-          "Marché global baissier (Bitcoin sous sa moyenne 21 j)"
-        ],
-        "volatilityPercent": 2.35,
-        "change30dPercent": -6.73,
-        "marketDown": true,
-        "prediction": false
-      }
-    },
-    "XRP": {
-      "action": "Attente",
-      "rsi": 61.63,
-      "sma7": 0.7071199231168305,
-      "sma21": 0.7503139728290296,
-      "reason": "RSI et moyennes mobiles",
-      "analysis": {
-        "score": 20,
-        "verdict": "Défavorable",
-        "points": [
-          "Tendance de fond baissière (moyenne 7 j sous 21 j)",
-          "Cours sous sa moyenne 21 j",
-          "RSI 62 : zone normale",
-          "Calme : 1.9 % de variation moyenne par jour",
-          "Marché global baissier (Bitcoin sous sa moyenne 21 j)"
-        ],
-        "volatilityPercent": 1.88,
-        "change30dPercent": -12.92,
-        "marketDown": true,
-        "prediction": false
-      }
-    },
-    "PEPE": {
-      "action": "Attente",
-      "reason": "Historique insuffisant"
-    },
-    "TAO": {
-      "action": "Attente",
-      "reason": "Historique insuffisant"
-    },
-    "ALGO": {
-      "action": "Attente",
-      "reason": "Historique insuffisant"
-    },
-    "DOGE": {
-      "action": "Attente",
-      "rsi": 54.41,
-      "sma7": 0.042960775868755206,
-      "sma21": 0.04623538492429367,
-      "reason": "RSI et moyennes mobiles",
-      "analysis": {
-        "score": 20,
-        "verdict": "Défavorable",
-        "points": [
-          "Tendance de fond baissière (moyenne 7 j sous 21 j)",
-          "Cours sous sa moyenne 21 j",
-          "RSI 54 : zone normale",
-          "Calme : 2.9 % de variation moyenne par jour",
-          "Marché global baissier (Bitcoin sous sa moyenne 21 j)"
-        ],
-        "volatilityPercent": 2.91,
-        "change30dPercent": -9.29,
-        "marketDown": true,
-        "prediction": false
-      }
-    },
-    "INJ": {
-      "action": "Attente",
-      "reason": "Historique insuffisant"
-    },
-    "UNI": {
-      "action": "Attente",
-      "reason": "Historique insuffisant"
-    },
-    "ICP": {
-      "action": "Attente",
-      "reason": "Historique insuffisant"
-    }
-  },
+  "signals": {},
   "trades": [
     {
       "date": "2026-11-15T14:59:45.528315+00:00",
@@ -503,8 +278,10 @@
     "2026-11-10T16:25:05.455381+00:00 : achat FICTIF BTC pour 120.0 EUR",
     "Simulation expérimentale activée : plafond d'arrêt portefeuille 50 %, ordre max 120 €, 8 positions, aucun ordre réel."
   ],
-  "updatedAt": "2026-12-20T22:15:08.872649+00:00",
-  "dataErrors": [],
+  "updatedAt": "2026-12-21T01:21:21.369300+00:00",
+  "dataErrors": [
+    "HTTP Error 429: Too Many Requests"
+  ],
   "savingsPolicy": {
     "provider": "Crypto.com App",
     "monthlyBitcoinBudgetEUR": 50,
@@ -5826,14 +5603,13 @@
   },
   "entryPrices": {},
   "performance": {
-    "initialCapital": 1600.0,
+    "initialCapital": 1600,
     "equity": 1577.77,
     "netPnl": -22.23,
     "returnPercent": -1.389,
-    "drawdownPercent": 1.755,
-    "totalTrades": 13,
-    "lastCalculatedAt": "2026-12-20T22:15:08.872649+00:00",
-    "simulated": true
+    "lastCalculatedAt": "2026-12-21T01:21:21.369300+00:00",
+    "simulated": true,
+    "totalTrades": 13
   },
   "equityHistory": [
     {
@@ -7390,6 +7166,11 @@
       "at": "2026-12-20T22:15:08.872649+00:00",
       "equity": 1577.77,
       "cash": 1577.77
+    },
+    {
+      "at": "2026-12-21T01:21:21.369300+00:00",
+      "equity": 1577.77,
+      "cash": 1577.771521
     }
   ],
   "experimentMode": "aggressive_simulation",
@@ -7509,7 +7290,7 @@
     "pauseNewBuysAtLossPercent": 5,
     "liquidateAtLossPercent": 10,
     "referenceCapital": 1600,
-    "lastCheckedAt": "2026-12-20T22:15:08.872649+00:00",
+    "lastCheckedAt": "2026-12-21T01:21:21.369300+00:00",
     "valuationComplete": true,
     "estimatedLiquidationBeforeActions": 1577.771521,
     "requiresApprovalToResume": false,
@@ -7525,7 +7306,7 @@
     "supplementalQuotes": {},
     "missingAssets": []
   },
-  "marketDataAvailable": true,
+  "marketDataAvailable": false,
   "historyAttempted": {
     "ethereum": 1797754910.390155,
     "bitcoin": 1797792872.816075,
