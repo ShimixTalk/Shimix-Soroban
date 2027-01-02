@@ -5,7 +5,7 @@
     "Aucun appel autorisé par ce module même si le drapeau enabled est modifié."
   ],
   "apiCallsImplemented": false,
-  "inputHash": "d27a5acd41a876f2f04d0143798dd9c1f101ff1ce7c7eea84ce994a2df56e520",
+  "inputHash": "ceaac034673b37c590b489698da2b30e44725f42e5447a62fadd22f72cd87708",
   "maxRequestUsd": 0,
   "monthlyBudgetUsd": 0,
   "networkCalls": 0,
@@ -26,1531 +26,1523 @@
       "errors": [
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "bitcoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "avalanche-2: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
-        },
-        {
-          "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
-        },
-        {
-          "code": "provider_history_revision",
-          "message": "dogecoin: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
+          "message": "ethereum: cotation historique modifiée par le fournisseur ; valeur archivée conservée."
         },
         {
           "code": "stale_or_unknown_quotes",
@@ -1882,28 +1874,28 @@
         "prudent": {
           "appliedToRobot": false,
           "baseline": {
-            "fees": 0.628061,
+            "fees": 0.627819,
             "maxDrawdownPercent": 0.58957,
-            "netPnl": 4.03787,
-            "netReturnPercent": 0.630917,
+            "netPnl": 3.917036,
+            "netReturnPercent": 0.612037,
             "terminalExitIncluded": true,
             "trades": 7
           },
           "candidate": {
-            "fees": 0.628061,
+            "fees": 0.627819,
             "maxDrawdownPercent": 0.58957,
-            "netPnl": 4.03787,
-            "netReturnPercent": 0.630917,
+            "netPnl": 3.917036,
+            "netReturnPercent": 0.612037,
             "terminalExitIncluded": true,
             "trades": 7
           },
-          "end": "2026-12-31",
-          "points": 51,
+          "end": "2027-01-01",
+          "points": 52,
           "start": "2026-11-11",
           "status": "forward_observation"
         }
       },
-      "generatedAt": "2027-01-01T22:56:03.985614+00:00",
+      "generatedAt": "2027-01-02T03:18:31.853272+00:00",
       "hypotheses": {
         "dynamique": {
           "baseline": {
@@ -2211,21 +2203,13 @@
       ],
       "mode": "shadow_simulation_only",
       "observed": {
-        "decisions": 6340,
+        "decisions": 6360,
         "entryReview": {
-          "at": "2027-01-01T22:06:16.165157+00:00",
+          "at": "2027-01-02T02:39:08.845528+00:00",
           "decisions": [],
           "version": "confirmed-entry-v2"
         },
         "equityAttribution": [
-          {
-            "equityChange": 0.0,
-            "executionAndCashEffect": 0.0,
-            "explanation": "Effet des cours sur les positions précédentes ; le solde inclut exécutions, frais et éventuels flux fictifs.",
-            "fromId": "robot:335917b28ab90ec441d286fdf98df4b9ae69facf",
-            "priceEffect": 0,
-            "toId": "robot:f2df7ba25e4c2b8d4aaa915fe78468dbaf41d3b5"
-          },
           {
             "equityChange": 0.0,
             "executionAndCashEffect": 0.0,
@@ -2617,6 +2601,14 @@
             "fromId": "robot:681ca5d15bf5ffdf8d682edfccb0bc485d987d12",
             "priceEffect": 0,
             "toId": "robot:11e0e9b5e93b62fcda81308cd155a965e9185836"
+          },
+          {
+            "equityChange": 0.0,
+            "executionAndCashEffect": 0.0,
+            "explanation": "Effet des cours sur les positions précédentes ; le solde inclut exécutions, frais et éventuels flux fictifs.",
+            "fromId": "robot:11e0e9b5e93b62fcda81308cd155a965e9185836",
+            "priceEffect": 0,
+            "toId": "robot:c1b0c78627ba754bbd21b931fb22f2a47b654007"
           }
         ],
         "errors": [
@@ -2900,10 +2892,10 @@
         "knownFees": 1.65859,
         "knownRealizedPnl": -22.228479,
         "latest": {
-          "at": "2027-01-01T22:06:16.165157+00:00",
+          "at": "2027-01-02T02:39:08.845528+00:00",
           "capital": 1600,
           "cash": 1577.771521,
-          "collectionDelaySeconds": 2987.820457,
+          "collectionDelaySeconds": 2363.007744,
           "currency": "EUR",
           "equity": 1577.771521,
           "quoteCacheAgeAtExecutionSeconds": 0.0,
@@ -2923,7 +2915,7 @@
           "Les signaux observés après exécution ne prouvent pas leur disponibilité avant l’ordre.",
           "Le journal conserve toutes ses lignes ; les vues détaillées sont limitées pour l’affichage."
         ],
-        "observations": 321,
+        "observations": 322,
         "outcomeQuality": {
           "automaticPromotion": false,
           "evidence": "insufficient_for_automatic_promotion",
@@ -3001,30 +2993,30 @@
           "id": "prudent",
           "initial": 640,
           "name": "Prudent",
-          "netProfit": -30.14,
+          "netProfit": -36.01,
           "paused": true,
-          "updatedAt": "2027-01-01T16:44:10.916Z",
-          "value": 529.86
+          "updatedAt": "2027-01-01T23:42:15.095Z",
+          "value": 523.99
         },
         {
           "feesPaid": 0.96,
           "id": "equilibre",
           "initial": 560,
           "name": "Équilibré",
-          "netProfit": -95.07,
+          "netProfit": -111.09,
           "paused": true,
-          "updatedAt": "2027-01-01T16:44:10.916Z",
-          "value": 384.93
+          "updatedAt": "2027-01-01T23:42:15.095Z",
+          "value": 368.91
         },
         {
           "feesPaid": 0.72,
           "id": "dynamique",
           "initial": 400,
           "name": "Dynamique",
-          "netProfit": -98.65,
+          "netProfit": -110.39,
           "paused": true,
-          "updatedAt": "2027-01-01T16:44:10.916Z",
-          "value": 261.35
+          "updatedAt": "2027-01-01T23:42:15.095Z",
+          "value": 249.61
         }
       ],
       "parallelChallenge": {
@@ -3037,13 +3029,13 @@
         "entries": {},
         "holdings": {},
         "issues": [],
-        "lastAt": "2027-01-01T22:06:16.165157+00:00",
+        "lastAt": "2027-01-02T02:39:08.845528+00:00",
         "lastBuy": {
           "ETHFI": 1794665941.960783
         },
         "lastSignalAt": "2026-11-14T22:54:27.833097+00:00",
         "netEquity": null,
-        "observations": 237,
+        "observations": 238,
         "pending": [],
         "pendingAvailableAt": "2026-11-14T22:55:12.664628+00:00",
         "rules": {
@@ -3095,45 +3087,45 @@
       },
       "profileJournal": [
         {
-          "decisions": 408,
+          "decisions": 410,
           "id": "prudent",
           "knownFees": 0.34,
           "latest": {
             "feesPaid": 0.3441186577724771,
             "initial": 640,
-            "netProfit": -30.14,
-            "updatedAt": "2027-01-01T16:44:10.916Z",
-            "value": 529.86
+            "netProfit": -36.01,
+            "updatedAt": "2027-01-01T23:42:15.095Z",
+            "value": 523.99
           },
-          "observations": 204,
+          "observations": 205,
           "uniqueTrades": 6
         },
         {
-          "decisions": 816,
+          "decisions": 820,
           "id": "equilibre",
           "knownFees": 0.95,
           "latest": {
             "feesPaid": 0.96,
             "initial": 560,
-            "netProfit": -95.07,
-            "updatedAt": "2027-01-01T16:44:10.916Z",
-            "value": 384.93
+            "netProfit": -111.09,
+            "updatedAt": "2027-01-01T23:42:15.095Z",
+            "value": 368.91
           },
-          "observations": 204,
+          "observations": 205,
           "uniqueTrades": 12
         },
         {
-          "decisions": 1224,
+          "decisions": 1230,
           "id": "dynamique",
           "knownFees": 0.72,
           "latest": {
             "feesPaid": 0.72,
             "initial": 400,
-            "netProfit": -98.65,
-            "updatedAt": "2027-01-01T16:44:10.916Z",
-            "value": 261.35
+            "netProfit": -110.39,
+            "updatedAt": "2027-01-01T23:42:15.095Z",
+            "value": 249.61
           },
-          "observations": 204,
+          "observations": 205,
           "uniqueTrades": 8
         }
       ],
@@ -3170,7 +3162,7 @@
           "status": "retain_reference_pending_evidence"
         }
       },
-      "sourceCursor": "11e0e9b5e93b62fcda81308cd155a965e9185836",
+      "sourceCursor": "c1b0c78627ba754bbd21b931fb22f2a47b654007",
       "version": 1
     },
     "restrictions": [
